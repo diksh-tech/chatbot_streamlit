@@ -1,0 +1,19 @@
+pypdf
+groq
+streamlit
+python-dotenv
+PyPDF2
+pandas
+
+# LangChain + Community integrations
+langchain
+langchain-community
+
+# HuggingFace embeddings
+sentence-transformers
+
+# Vector DB
+chromadb
+
+# Groq LLM integration
+langchain-groq
